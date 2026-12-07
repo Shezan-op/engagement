@@ -134,7 +134,7 @@ export default function App() {
               <FloralFiligree />
 
               <h1 className="couple-name-gold" style={{ marginTop: '0.85rem' }}>
-                {couple.brideName}
+                {couple.groomName}
               </h1>
 
               <div className="couple-ampersand" aria-label="and">
@@ -142,7 +142,7 @@ export default function App() {
               </div>
 
               <h2 className="couple-name-gold" style={{ marginBottom: '0.85rem' }}>
-                {couple.groomName}
+                {couple.brideName}
               </h2>
 
               <FloralFiligree />
