@@ -220,8 +220,8 @@ async function renderInvitationCanvas() {
 
   // Couple Names in Center
   ctx.fillStyle = '#E8D5A3';
-  ctx.font = '700 78px Cinzel, Georgia, serif';
-  ctx.fillText(couple.brideName, W / 2, 650);
+  ctx.font = '700 72px Cinzel, Georgia, serif';
+  ctx.fillText(couple.groomName, W / 2, 650);
 
   ctx.strokeStyle = '#D4AF37';
   ctx.lineWidth = 2.5;
@@ -233,8 +233,8 @@ async function renderInvitationCanvas() {
   ctx.fillText('&', W / 2, 740);
 
   ctx.fillStyle = '#E8D5A3';
-  ctx.font = '700 72px Cinzel, Georgia, serif';
-  ctx.fillText(couple.groomName, W / 2, 850);
+  ctx.font = '700 78px Cinzel, Georgia, serif';
+  ctx.fillText(couple.brideName, W / 2, 850);
 
   ctx.strokeStyle = '#D4AF37';
   ctx.beginPath();
@@ -414,7 +414,7 @@ export default function InvitationCard() {
                 color: '#E8D5A3',
               }}
             >
-              {couple.brideName}
+              {couple.groomName}
             </h3>
             <div
               style={{
@@ -435,7 +435,7 @@ export default function InvitationCard() {
                 color: '#E8D5A3',
               }}
             >
-              {couple.groomName}
+              {couple.brideName}
             </h3>
 
             <div
