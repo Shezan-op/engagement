@@ -16,9 +16,9 @@ function downloadCalendarInvite() {
   const { couple, event } = EVENT_CONFIG;
   const dtStartUtc = '20261219T053000Z';
   const dtEndUtc = '20261219T103000Z';
-  const summary = `${event.title}: ${couple.brideName} & ${couple.groomName}`;
+  const summary = `${event.title}: ${couple.groomName} & ${couple.brideName}`;
   const location = `${event.venueName}, ${event.fullAddress}`;
-  const description = `Bismillah-ir-Rahman-ir-Raheem. Join us in celebrating the engagement ceremony of ${couple.brideName} & ${couple.groomName}.`;
+  const description = `Bismillah-ir-Rahman-ir-Raheem. Join us in celebrating the engagement ceremony of ${couple.groomName} & ${couple.brideName}.`;
 
   const ics = [
     'BEGIN:VCALENDAR',
@@ -65,8 +65,8 @@ export default function EventDetails() {
     },
     {
       kicker: 'Bride & Groom',
-      value: `${couple.brideName} & ${couple.groomName}`,
-      sub: `Bride: ${couple.brideName} • Groom: ${couple.groomName}`,
+      value: `${couple.groomName} & ${couple.brideName}`,
+      sub: `Groom: ${couple.groomName} • Bride: ${couple.brideName}`,
       Icon: UserCheck,
     },
     {
@@ -102,8 +102,8 @@ export default function EventDetails() {
         <h2 className="section-heading-gold">Event Details &amp; Venue</h2>
         <OrnamentalDivider />
         <p className="section-subtitle">
-          Join our families in celebrating the engagement ceremony of {couple.brideName} &amp;{' '}
-          {couple.groomName}.
+          Join our families in celebrating the engagement ceremony of {couple.groomName} &amp;{' '}
+          {couple.brideName}.
         </p>
 
         <div style={{ marginTop: '1.35rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.85rem' }}>

@@ -106,7 +106,7 @@ export default function Envelope({ onOpenComplete }) {
                 marginTop: '0.35rem',
               }}
             >
-              {couple.brideName} &amp; {couple.groomName}
+              {couple.groomName} &amp; {couple.brideName}
             </div>
             <div
               style={{
@@ -200,7 +200,7 @@ export default function Envelope({ onOpenComplete }) {
             color: '#FFFFFF',
           }}
         >
-          {couple.brideName} &amp; {couple.groomName}
+          {couple.groomName} &amp; {couple.brideName}
         </p>
 
         <button type="button" className="btn-gold" onClick={handleOpen}>

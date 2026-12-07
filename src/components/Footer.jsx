@@ -34,7 +34,7 @@ export default function Footer({ onReplayEnvelope }) {
             color: '#E8D5A3',
           }}
         >
-          {couple.brideName} &amp; {couple.groomName}
+          {couple.groomName} &amp; {couple.brideName}
         </p>
 
         <p style={{ margin: 0, fontSize: '0.95rem', color: '#FAF9F3' }}>
